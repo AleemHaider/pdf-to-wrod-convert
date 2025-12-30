@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Tools Pro - Convert, Edit & Manage PDFs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <rect width="40" height="40" rx="8" fill="url(#gradient)"/>
+                    <path d="M12 10h16v4H12zM12 18h16v4H12zM12 26h10v4H12z" fill="white"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#667eea"/>
+                            <stop offset="100%" stop-color="#764ba2"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>PDF Tools Pro</span>
+            </div>
+            <nav class="nav">
+                <a href="#tools">Tools</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">All Your PDF Tools in One Place</h1>
+            <p class="hero-subtitle">Convert, edit, merge, split, and compress PDFs online - fast, secure, and free</p>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-width="2"/>
+                    </svg>
+                    <span>100% Secure</span>
+                </div>
+                <div class="hero-feature">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                        <path d="M12 6v6l4 2" stroke-width="2"/>
+                    </svg>
+                    <span>Lightning Fast</span>
+                </div>
+                <div class="hero-feature">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke-width="2"/>
+                    </svg>
+                    <span>No Registration</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools-section">
+        <div class="container">
+            <h2 class="section-title">PDF Conversion Tools</h2>
+            <div class="tools-grid">
+                <!-- PDF to Word -->
+                <div class="tool-card" data-tool="pdf-to-word">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#3b82f6" opacity="0.1"/>
+                            <path d="M18 14h12v4H18zM18 22h12v4H18zM18 30h8v4h-8z" fill="#3b82f6"/>
+                        </svg>
+                    </div>
+                    <h3>PDF to Word</h3>
+                    <p>Convert PDF to editable Word document</p>
+                    <button class="btn-primary" onclick="openTool('pdf-to-word')">Convert Now</button>
+                </div>
+
+                <!-- Word to PDF -->
+                <div class="tool-card" data-tool="word-to-pdf">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#8b5cf6" opacity="0.1"/>
+                            <path d="M18 14h12v4H18zM18 22h12v4H18zM18 30h8v4h-8z" fill="#8b5cf6"/>
+                        </svg>
+                    </div>
+                    <h3>Word to PDF</h3>
+                    <p>Convert Word documents to PDF format</p>
+                    <button class="btn-primary" onclick="openTool('word-to-pdf')">Convert Now</button>
+                </div>
+
+                <!-- PDF to Image -->
+                <div class="tool-card" data-tool="pdf-to-image">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#ec4899" opacity="0.1"/>
+                            <rect x="14" y="14" width="20" height="20" rx="2" fill="#ec4899" opacity="0.3"/>
+                            <circle cx="20" cy="20" r="3" fill="#ec4899"/>
+                        </svg>
+                    </div>
+                    <h3>PDF to Image</h3>
+                    <p>Convert PDF pages to JPG, PNG images</p>
+                    <button class="btn-primary" onclick="openTool('pdf-to-image')">Convert Now</button>
+                </div>
+
+                <!-- Image to PDF -->
+                <div class="tool-card" data-tool="image-to-pdf">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#10b981" opacity="0.1"/>
+                            <rect x="14" y="14" width="20" height="20" rx="2" fill="#10b981" opacity="0.3"/>
+                            <circle cx="20" cy="20" r="3" fill="#10b981"/>
+                        </svg>
+                    </div>
+                    <h3>Image to PDF</h3>
+                    <p>Convert JPG, PNG images to PDF</p>
+                    <button class="btn-primary" onclick="openTool('image-to-pdf')">Convert Now</button>
+                </div>
+
+                <!-- Merge PDF -->
+                <div class="tool-card" data-tool="merge-pdf">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#f59e0b" opacity="0.1"/>
+                            <rect x="14" y="16" width="12" height="16" rx="2" fill="#f59e0b" opacity="0.5"/>
+                            <rect x="22" y="16" width="12" height="16" rx="2" fill="#f59e0b"/>
+                        </svg>
+                    </div>
+                    <h3>Merge PDF</h3>
+                    <p>Combine multiple PDFs into one</p>
+                    <button class="btn-primary" onclick="openTool('merge-pdf')">Merge Now</button>
+                </div>
+
+                <!-- Split PDF -->
+                <div class="tool-card" data-tool="split-pdf">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#ef4444" opacity="0.1"/>
+                            <rect x="14" y="16" width="8" height="16" rx="2" fill="#ef4444"/>
+                            <rect x="26" y="16" width="8" height="16" rx="2" fill="#ef4444" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <h3>Split PDF</h3>
+                    <p>Extract pages from your PDF</p>
+                    <button class="btn-primary" onclick="openTool('split-pdf')">Split Now</button>
+                </div>
+
+                <!-- Compress PDF -->
+                <div class="tool-card" data-tool="compress-pdf">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#06b6d4" opacity="0.1"/>
+                            <path d="M24 14v12m0 0l-4-4m4 4l4-4M14 30h20" stroke="#06b6d4" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <h3>Compress PDF</h3>
+                    <p>Reduce PDF file size</p>
+                    <button class="btn-primary" onclick="openTool('compress-pdf')">Compress Now</button>
+                </div>
+
+                <!-- Rotate PDF -->
+                <div class="tool-card" data-tool="rotate-pdf">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#8b5cf6" opacity="0.1"/>
+                            <path d="M24 14v20M24 14l-6 6M24 14l6 6" stroke="#8b5cf6" stroke-width="3"/>
+                            <circle cx="24" cy="24" r="12" stroke="#8b5cf6" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>Rotate PDF</h3>
+                    <p>Rotate PDF pages by 90, 180, or 270 degrees</p>
+                    <button class="btn-primary" onclick="openTool('rotate-pdf')">Rotate Now</button>
+                </div>
+
+                <!-- Watermark PDF -->
+                <div class="tool-card" data-tool="watermark-pdf">
+                    <div class="tool-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#14b8a6" opacity="0.1"/>
+                            <rect x="14" y="14" width="20" height="20" rx="2" stroke="#14b8a6" stroke-width="2" fill="none"/>
+                            <text x="24" y="28" text-anchor="middle" fill="#14b8a6" font-size="8" font-weight="bold">W</text>
+                        </svg>
+                    </div>
+                    <h3>Watermark PDF</h3>
+                    <p>Add custom text watermark to your PDF</p>
+                    <button class="btn-primary" onclick="openTool('watermark-pdf')">Add Watermark</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Converter Modal -->
+    <div id="converterModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">PDF Converter</h2>
+                <button class="close-btn" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="upload-area" id="uploadArea">
+                    <svg class="upload-icon" width="64" height="64" viewBox="0 0 64 64" fill="none">
+                        <path d="M32 16v24m0-24l-8 8m8-8l8 8M16 40v8a4 4 0 004 4h24a4 4 0 004-4v-8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <h3>Drop your file here</h3>
+                    <p>or click to browse</p>
+                    <input type="file" id="fileInput" hidden>
+                    <button class="btn-secondary" onclick="event.stopPropagation(); document.getElementById('fileInput').click()">Choose File</button>
+                    <p class="file-info">Maximum file size: 20MB</p>
+                </div>
+
+                <div id="multipleUploadArea" style="display: none;">
+                    <h3>Upload multiple PDFs (2-5 files)</h3>
+                    <input type="file" id="multipleFileInput" multiple accept=".pdf" hidden>
+                    <button class="btn-secondary" onclick="event.stopPropagation(); document.getElementById('multipleFileInput').click()">Choose Files</button>
+                    <div id="fileList" class="file-list"></div>
+                </div>
+
+                <div id="optionsArea" style="display: none; margin-top: 20px;">
+                    <label for="formatSelect">Output Format:</label>
+                    <select id="formatSelect" class="format-select">
+                        <option value="jpg">JPG</option>
+                        <option value="png">PNG</option>
+                        <option value="tiff">TIFF</option>
+                    </select>
+                </div>
+
+                <div id="splitOptions" style="display: none; margin-top: 20px;">
+                    <label for="pageRanges">Page Ranges (e.g., 1-3,5,7-9):</label>
+                    <input type="text" id="pageRanges" class="page-input" placeholder="Leave empty to split first page">
+                </div>
+
+                <div id="rotateOptions" style="display: none; margin-top: 20px;">
+                    <label for="rotationSelect">Rotation Angle:</label>
+                    <select id="rotationSelect" class="format-select">
+                        <option value="90">90° (Clockwise)</option>
+                        <option value="180">180°</option>
+                        <option value="270">270° (Counter-clockwise)</option>
+                    </select>
+                </div>
+
+                <div id="watermarkOptions" style="display: none; margin-top: 20px;">
+                    <label for="watermarkText">Watermark Text:</label>
+                    <input type="text" id="watermarkText" class="page-input" placeholder="Enter watermark text" value="CONFIDENTIAL">
+                </div>
+
+                <div id="qualityOptions" style="display: none; margin-top: 20px;">
+                    <label for="qualitySelect">Conversion Quality:</label>
+                    <select id="qualitySelect" class="format-select">
+                        <option value="standard">Standard (Faster)</option>
+                        <option value="high" selected>High Quality (Better Layout)</option>
+                    </select>
+                    <p class="file-info">High quality mode uses strict layout preservation for better accuracy</p>
+                </div>
+
+                <div id="processingArea" style="display: none;">
+                    <div class="processing">
+                        <div class="spinner"></div>
+                        <p>Processing your file...</p>
+                    </div>
+                </div>
+
+                <div id="resultArea" style="display: none;">
+                    <div class="success-message">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" fill="#10b981" opacity="0.1"/>
+                            <path d="M20 32l8 8 16-16" stroke="#10b981" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                        <h3>Conversion Complete!</h3>
+                        <p>Your file has been processed successfully</p>
+                        <button class="btn-primary" id="downloadBtn">Download File</button>
+                        <button class="btn-secondary" onclick="resetModal()">Convert Another</button>
+                    </div>
+                </div>
+
+                <div id="errorArea" style="display: none;">
+                    <div class="error-message">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" fill="#ef4444" opacity="0.1"/>
+                            <path d="M32 20v16M32 44v.01" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                        <h3>Error</h3>
+                        <p id="errorMessage">Something went wrong</p>
+                        <button class="btn-secondary" onclick="resetModal()">Try Again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose PDF Tools Pro?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Private</h3>
+                    <p>All files are processed securely and deleted automatically after conversion</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Processing</h3>
+                    <p>Advanced algorithms ensure quick conversion without compromising quality</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Works Everywhere</h3>
+                    <p>Access from any device with a browser - no installation required</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💯</div>
+                    <h3>High Quality</h3>
+                    <p>Maintain document formatting and quality throughout conversion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 PDF Tools Pro. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
